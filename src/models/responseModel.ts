@@ -19,6 +19,7 @@ export const successResponse = <T>(
 
 /**
  * Creates a standardized error response object.
+ * Change this line to trigger PR
  * This ensures all API errors follow the same format for consistent client handling.
  *
  * @param {string} message - The error message to display to the client.
